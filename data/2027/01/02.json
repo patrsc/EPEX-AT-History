@@ -1,0 +1,150 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "start_timestamp": 1798844400000,
+      "end_timestamp": 1798848000000,
+      "marketprice": 77.44,
+      "unit": "Eur/MWh"
+    },
+    {
+      "start_timestamp": 1798848000000,
+      "end_timestamp": 1798851600000,
+      "marketprice": 75.02,
+      "unit": "Eur/MWh"
+    },
+    {
+      "start_timestamp": 1798851600000,
+      "end_timestamp": 1798855200000,
+      "marketprice": 70,
+      "unit": "Eur/MWh"
+    },
+    {
+      "start_timestamp": 1798855200000,
+      "end_timestamp": 1798858800000,
+      "marketprice": 68.22,
+      "unit": "Eur/MWh"
+    },
+    {
+      "start_timestamp": 1798858800000,
+      "end_timestamp": 1798862400000,
+      "marketprice": 68.78,
+      "unit": "Eur/MWh"
+    },
+    {
+      "start_timestamp": 1798862400000,
+      "end_timestamp": 1798866000000,
+      "marketprice": 74.17,
+      "unit": "Eur/MWh"
+    },
+    {
+      "start_timestamp": 1798866000000,
+      "end_timestamp": 1798869600000,
+      "marketprice": 74.85,
+      "unit": "Eur/MWh"
+    },
+    {
+      "start_timestamp": 1798869600000,
+      "end_timestamp": 1798873200000,
+      "marketprice": 96.81,
+      "unit": "Eur/MWh"
+    },
+    {
+      "start_timestamp": 1798873200000,
+      "end_timestamp": 1798876800000,
+      "marketprice": 113.01,
+      "unit": "Eur/MWh"
+    },
+    {
+      "start_timestamp": 1798876800000,
+      "end_timestamp": 1798880400000,
+      "marketprice": 113.96,
+      "unit": "Eur/MWh"
+    },
+    {
+      "start_timestamp": 1798880400000,
+      "end_timestamp": 1798884000000,
+      "marketprice": 113.48,
+      "unit": "Eur/MWh"
+    },
+    {
+      "start_timestamp": 1798884000000,
+      "end_timestamp": 1798887600000,
+      "marketprice": 114.79,
+      "unit": "Eur/MWh"
+    },
+    {
+      "start_timestamp": 1798887600000,
+      "end_timestamp": 1798891200000,
+      "marketprice": 118.89,
+      "unit": "Eur/MWh"
+    },
+    {
+      "start_timestamp": 1798891200000,
+      "end_timestamp": 1798894800000,
+      "marketprice": 117.98,
+      "unit": "Eur/MWh"
+    },
+    {
+      "start_timestamp": 1798894800000,
+      "end_timestamp": 1798898400000,
+      "marketprice": 131.51,
+      "unit": "Eur/MWh"
+    },
+    {
+      "start_timestamp": 1798898400000,
+      "end_timestamp": 1798902000000,
+      "marketprice": 149.93,
+      "unit": "Eur/MWh"
+    },
+    {
+      "start_timestamp": 1798902000000,
+      "end_timestamp": 1798905600000,
+      "marketprice": 159.94,
+      "unit": "Eur/MWh"
+    },
+    {
+      "start_timestamp": 1798905600000,
+      "end_timestamp": 1798909200000,
+      "marketprice": 165.23,
+      "unit": "Eur/MWh"
+    },
+    {
+      "start_timestamp": 1798909200000,
+      "end_timestamp": 1798912800000,
+      "marketprice": 165,
+      "unit": "Eur/MWh"
+    },
+    {
+      "start_timestamp": 1798912800000,
+      "end_timestamp": 1798916400000,
+      "marketprice": 164.54,
+      "unit": "Eur/MWh"
+    },
+    {
+      "start_timestamp": 1798916400000,
+      "end_timestamp": 1798920000000,
+      "marketprice": 158.97,
+      "unit": "Eur/MWh"
+    },
+    {
+      "start_timestamp": 1798920000000,
+      "end_timestamp": 1798923600000,
+      "marketprice": 149.77,
+      "unit": "Eur/MWh"
+    },
+    {
+      "start_timestamp": 1798923600000,
+      "end_timestamp": 1798927200000,
+      "marketprice": 149.42,
+      "unit": "Eur/MWh"
+    },
+    {
+      "start_timestamp": 1798927200000,
+      "end_timestamp": 1798930800000,
+      "marketprice": 129.93,
+      "unit": "Eur/MWh"
+    }
+  ],
+  "url": "/at/v1/marketdata"
+}
